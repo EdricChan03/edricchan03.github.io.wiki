@@ -2,6 +2,7 @@
 Q. How do you get the sleek appearance?
 
 A. 
+
 | Site    | Material Design Lite                 | Angular               | Angular Material               |
 |---------|--------------------------------------|-----------------------|--------------------------------|
 | Website | https://getmdl.io/started/index.html | https://angularjs.org | https://material.angularjs.org |
@@ -17,6 +18,7 @@ A. I created the site to let you know more about me and what I am currently doin
 Q. Where can I code?
 
 A. You can code at...
+
 | Site    | Codeacademy                                                  | Codeschool                                                               | Khan Academy                                                                                | Treehouse                                                                                                                 | Pluralsight                                                 | Udacity                           |
 |---------|--------------------------------------------------------------|--------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------|-----------------------------------|
 | Website | https://codeacademy.com                                      | https://codeschool.com                                                   | https://khanacademy.org                                                                     | https://teamtreehouse.com                                                                                                 | https://pluralsight.com                                     | https://www.udacity.com           |

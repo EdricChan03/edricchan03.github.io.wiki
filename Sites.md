@@ -3,7 +3,7 @@
 * [Main](https://chan4077.github.io)
 * [Angular](https://chan4077.github.io/angular)
   * [AngularJS](https://chan4077.github.io/angular/angularjs.html)
-  * [AngularToDo](https://chan4077.github.io/angulartodo.html)
+  * [AngularToDo](https://chan4077.github.io/angular/angulartodo.html)
 * [Blog](https://chan4077.github.io/blog)
 * [Media](https://chan4077.github.io/media)
 * [Notes](https://chan4077.github.io/notes)

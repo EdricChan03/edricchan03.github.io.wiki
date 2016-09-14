@@ -2,7 +2,7 @@
 
 If you need help navigating, or have issues, consult the wiki for known issues!
 
-This site is made with **Angular**, **HTML5**, **CSS3** and **Material Design Lite**.
+This site is made with **Angular**, **Angular Material**, **HTML5**, **CSS3** and **Material Design Lite**.
 
 * For more information on Material Design Lite, head [here](https://getmdl.io)
 * For more information on Angular, head [here](https://angularjs.org)

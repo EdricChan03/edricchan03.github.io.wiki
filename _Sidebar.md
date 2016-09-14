@@ -1,0 +1,10 @@
+## Follow me on:
+* [Twitter](https://twitter.com/Chan4077)
+* [Facebook](https://facebook.com/Chan4077)
+* [Instagram](https://instagram.com/chanedric)
+* [Google+](https://plus.google.com/108173317645034603378)
+* [YouTube](https://www.youtube.com/channel/UCr2qrcCxls5FnYXsNFtVEzw)
+
+## Related Websites:
+* [My Blog](https://chanziyangedric.blogspot.sg)
+* [Google Drive -> Projects](https://drive.google.com/drive/folders/0Bxl_bIp5zf4CSEVLYkVwUnJhUFU)

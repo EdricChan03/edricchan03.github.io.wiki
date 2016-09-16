@@ -10,6 +10,7 @@
 - [x] Add sidenav
 
 # 16 Sept 2016
-- [x] Pull branches: `wiki`
 - [x] Add projects
 - [x] Add `mdToast` to Submit button
+- [x] Changed linking of wiki images
+- [x] **Merge Pull Request**

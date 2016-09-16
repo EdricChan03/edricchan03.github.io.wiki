@@ -6,5 +6,4 @@ To where this goes: [Chan4077.Github.io](https://chan4077.github.io)
 In this wiki, I will show you through my project site!
 You can find the navigation links when you click on the arrow:
 
-
-
+![Wiki Navigation](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/wiki/wiki/img/wiki_nav.jpg)

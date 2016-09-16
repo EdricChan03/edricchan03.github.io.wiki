@@ -2,8 +2,12 @@
 - [x] Finally got the `md-sidenav` working
 - [x] My Beta Site is almost finished
 - [x] Changed MDL (`post.html`) from `1.1.3` to `1.2.1`
-- [ ] **New issue with the `md-menu`: clicking on it does not show any `mdDialog`**
+- [x] **New issue with the `md-menu`: clicking on it does not show any `mdDialog`** (**UPDATE**: Fixed! [Issue](https://github.com/Chan4077/chan4077.github.io/issues/3))
 
 # 14 Sept 2016
 - [x] Added a custom footbar and sidebar on the wiki
 - [x] Changed title from _Changelog_ to _What's New_
+
+# 16 Sept 2016
+- [x] Pull branches: _Wiki_ and _backup_sept_
+- [x] Add projects

@@ -13,4 +13,4 @@
 - [x] Add projects
 - [x] Add `mdToast` to Submit button
 - [x] Changed linking of wiki images
-- [x] **[Merge Pull Request #4](https://github.com/Chan4077/chan4077.github.io/pull/4)**
+- [x] **[Merge Pull Request #4](https://github.com/Chan4077/chan4077.github.io/pull/4)** [Commit](https://github.com/Chan4077/chan4077.github.io/commit/e914debfe697bdcfc72637a862fb05b5a0e407d3)

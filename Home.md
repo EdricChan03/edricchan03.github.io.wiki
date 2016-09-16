@@ -7,3 +7,6 @@ In this wiki, I will show you through my project site!
 You can find the navigation links when you click on the arrow:
 
 ![Wiki Navigation](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/master/wiki/img/wiki_nav.jpg)
+
+# Projects (Wiki):
+![Wiki Projects](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/master/wiki/img/wiki_project.jpg)

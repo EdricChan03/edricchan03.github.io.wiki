@@ -7,7 +7,9 @@
 # 14 Sept 2016
 - [x] Added a custom footbar and sidebar on the wiki
 - [x] Changed title from _Changelog_ to _What's New_
+- [x] Add sidenav
 
 # 16 Sept 2016
 - [x] Pull branches: _Wiki_ and _backup_sept_
 - [x] Add projects
+- [x] Add mdToast to Submit button

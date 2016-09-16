@@ -25,4 +25,32 @@ A. You can code at...
 | Notes   | Free coding courses, although quizzes require a subscription | Some courses are free, but most require a subscription. (Monthly/Yearly) | Khanacademy has not many good things, although you can do the [HOC](https://code.org/learn) | You can start a 7-day trial, then a credit card is required | Pluralsight has a trial, but subscription is monthly/yearly | Pluralsight has a trial, but subscription is monthly/yearly | Udacity has free courses for you! |
 (Phew. That was a bunch to write...)
 
+Q. How do I import Angular and Angular Material?
+
+A. Here it is:
+```html
+<html ng-app="BlankApp">
+<!--Replace BlankApp with your app name-->
+<head>
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/angular_material/1.1.1/angular-material.min.css">
+    <!-- Angular Material requires Angular.js Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.5.8/angular.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.5.8/angular-animate.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.5.8/angular-aria.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.5.8/angular-messages.min.js"></script>
+    <!-- Angular Material Library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angular_material/1.1.1/angular-material.min.js"></script>
+<!--Your app file-->
+</head>
+<body>
+<!--Content goes here-->
+</body>
+<!--Script for app bootstrap-->
+<script>
+// Substitute BlankApp as your app name
+angular.module('BlankApp', ['ngMaterial']);
+</script>
+</html>
+```
+
 ## More questions? Comment them down below!

@@ -10,6 +10,6 @@
 - [x] Add sidenav
 
 # 16 Sept 2016
-- [x] Pull branches: _Wiki_ and _backup_sept_
+- [x] Pull branches: `wiki`
 - [x] Add projects
-- [x] Add mdToast to Submit button
+- [x] Add `mdToast` to Submit button

@@ -1,4 +1,4 @@
-Contents
+# Contents
 - [Welcome to the chan4077.github.io wiki!](#welcome-to-the-chan4077githubio-wiki)
 - [Introduction](#introduction)
 - [Projects (Wiki)](#projects-wiki)

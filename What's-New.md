@@ -1,3 +1,9 @@
+# Dates
+- [13 Sept 2016](#13-sept-2016)
+- [14 Sept 2016](#14-sept-2016)
+- [16 Sept 2016](#16-sept-2016)
+- [24 Sept 2016](#24-sept-2016)
+
 ## 13 Sept 2016
 - [x] Finally got the `md-sidenav` working
 - [x] My Beta Site is almost finished
@@ -14,3 +20,7 @@
 - [x] Add `mdToast` to Submit button
 - [x] Changed linking of wiki images
 - [x] **[Merge Pull Request #4](https://github.com/Chan4077/chan4077.github.io/pull/4)** [Commit](https://github.com/Chan4077/chan4077.github.io/commit/e914debfe697bdcfc72637a862fb05b5a0e407d3)
+
+## 24 Sept 2016
+- [x] Add table of contents to the wiki
+- [x] Change from `[Material Icons](https://design.google.com/icons)` to `[materialdesignicons](https://materialdesignicons.com)` - **This only applies to Test site**

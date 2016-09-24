@@ -1,3 +1,7 @@
+# Contents
+- [How do I use this wiki?](#how-do-i-use-this-wiki)
+- [VERSIONS](#versions)
+
 # How do I use this wiki?
 
 If you need help navigating, or have issues, consult the wiki for known issues!

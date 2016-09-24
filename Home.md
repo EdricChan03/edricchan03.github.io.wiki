@@ -1,11 +1,15 @@
 # Contents
 - [Welcome to the chan4077.github.io wiki!](#welcome-to-the-chan4077githubio-wiki)
+- [Snapshot of the Site](#snapshot-of-the-site)
 - [Introduction](#introduction)
 - [Projects (Wiki)](#projects-wiki)
 
 # Welcome to the chan4077.github.io wiki!
 
 To where this goes: [Chan4077.Github.io](https://chan4077.github.io)
+
+# Snapshot of the Site:
+
 
 # Introduction:
 In this wiki, I will show you through my project site!

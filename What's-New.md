@@ -23,4 +23,4 @@
 
 ## 24 Sept 2016
 - [x] Add table of contents to the wiki
-- [x] Change from `[Material Icons](https://design.google.com/icons)` to `[materialdesignicons](https://materialdesignicons.com)` - **This only applies to Test site**
+- [x] Change from [Material Icons](https://design.google.com/icons) to [materialdesignicons](https://materialdesignicons.com) - **This only applies to Test site**

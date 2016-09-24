@@ -1,6 +1,6 @@
 # Contents:
 - [Beta Site](#beta-site)
-- [Snapshot]
+- [Snapshot](#snapshot---16-sep-2016)
 # Beta Site
 Check out my **new BETA** site!
 

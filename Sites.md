@@ -1,3 +1,7 @@
+# Contents
+- [Site Directory](#site-directory)
+- [Future](#future)
+
 # Site Directory:
 
 * [Main](https://chan4077.github.io)

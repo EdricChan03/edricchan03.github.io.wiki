@@ -13,6 +13,7 @@
 - [ ] Migrate Beta site to Main
 - [ ] Add functional share button at Beta site
 - [ ] Make `Send Feedback` and `Get Help` functional
+
 ### 13 Sept 2016
 - [x] Finally got the `md-sidenav` working
 - [x] My Beta Site is almost finished

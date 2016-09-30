@@ -1,38 +1,39 @@
 # Contents:
 - [Dates](#dates)
-- [In Progress/Todo](#in-progress/todo)
-# Dates
+- [In Progress/Todo](#in-progress-todo)
+
+## Dates:
 - [13 Sept 2016](#13-sept-2016)
 - [14 Sept 2016](#14-sept-2016)
 - [16 Sept 2016](#16-sept-2016)
 - [24 Sept 2016](#24-sept-2016)
 - [30 Sept 2016](#30-sept-2016)
 
-## In Progress/Todo:
+### In Progress/Todo:
 - [ ] Migrate Beta site to Main
 - [ ] Add functional share button at Beta site
 - [ ] Make `Send Feedback` and `Get Help` functional
-## 13 Sept 2016
+### 13 Sept 2016
 - [x] Finally got the `md-sidenav` working
 - [x] My Beta Site is almost finished
 - [x] Changed MDL (`post.html`) from `1.1.3` to `1.2.1`
 - [x] **New issue with the `md-menu`: clicking on it does not show any `mdDialog`** (**UPDATE**: Fixed! [Issue](https://github.com/Chan4077/chan4077.github.io/issues/3))
 
-## 14 Sept 2016
+### 14 Sept 2016
 - [x] Added a custom footbar and sidebar on the wiki
 - [x] Changed title from _Changelog_ to _What's New_
 - [x] Add sidenav
 
-## 16 Sept 2016
+### 16 Sept 2016
 - [x] Add projects
 - [x] Add `mdToast` to Submit button
 - [x] Changed linking of wiki images
 - [x] **[Merge Pull Request #4](https://github.com/Chan4077/chan4077.github.io/pull/4)** [Commit](https://github.com/Chan4077/chan4077.github.io/commit/e914debfe697bdcfc72637a862fb05b5a0e407d3)
 
-## 24 Sept 2016
+### 24 Sept 2016
 - [x] Add table of contents to the wiki
 - [x] Change from [Material Icons](https://design.google.com/icons) to [materialdesignicons](https://materialdesignicons.com) - **This only applies to Test site**
 
-## 30 Sept 2016
+### 30 Sept 2016
 - [x] Format file locations
 - [x] Add new favicon

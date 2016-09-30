@@ -10,6 +10,7 @@ To where this goes: [Chan4077.Github.io](https://chan4077.github.io)
 
 # Snapshot of the Site:
 
+![Main Page](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/master/wiki/img/wiki_mainpage.jpg)
 
 # Introduction:
 In this wiki, I will show you through my project site!

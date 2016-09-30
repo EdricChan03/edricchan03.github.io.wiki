@@ -1,3 +1,6 @@
+# Contents:
+- [Dates](#dates)
+- [In Progress/Todo](#in-progress/todo)
 # Dates
 - [13 Sept 2016](#13-sept-2016)
 - [14 Sept 2016](#14-sept-2016)
@@ -5,6 +8,10 @@
 - [24 Sept 2016](#24-sept-2016)
 - [30 Sept 2016](#30-sept-2016)
 
+## In Progress/Todo:
+- [ ] Migrate Beta site to Main
+- [ ] Add functional share button at Beta site
+- [ ] Make `Send Feedback` and `Get Help` functional
 ## 13 Sept 2016
 - [x] Finally got the `md-sidenav` working
 - [x] My Beta Site is almost finished
@@ -29,7 +36,3 @@
 ## 30 Sept 2016
 - [x] Format file locations
 - [x] Add new favicon
-
-### In Progress:
-- [ ] Add functional share button in Beta site
-- [ ] Migrate Beta site to main site

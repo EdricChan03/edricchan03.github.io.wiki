@@ -3,6 +3,7 @@
 - [14 Sept 2016](#14-sept-2016)
 - [16 Sept 2016](#16-sept-2016)
 - [24 Sept 2016](#24-sept-2016)
+- [30 Sept 2016](#30-sept-2016)
 
 ## 13 Sept 2016
 - [x] Finally got the `md-sidenav` working
@@ -24,3 +25,10 @@
 ## 24 Sept 2016
 - [x] Add table of contents to the wiki
 - [x] Change from [Material Icons](https://design.google.com/icons) to [materialdesignicons](https://materialdesignicons.com) - **This only applies to Test site**
+
+## 30 Sept 2016
+- [x] Format file locations
+- [x] Add new favicon
+### In Progress:
+- [ ] Add functional share button in Beta site
+- [ ] Migrate Beta site to main site

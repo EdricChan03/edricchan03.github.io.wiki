@@ -29,6 +29,7 @@
 ## 30 Sept 2016
 - [x] Format file locations
 - [x] Add new favicon
+
 ### In Progress:
 - [ ] Add functional share button in Beta site
 - [ ] Migrate Beta site to main site

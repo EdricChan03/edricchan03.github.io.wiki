@@ -1,6 +1,7 @@
 # Contents
 - [Welcome to the chan4077.github.io wiki!](#welcome-to-the-chan4077githubio-wiki)
 - [Snapshot of the Site](#snapshot-of-the-site)
+
 ⋅⋅1. [Main Page](#main-page)
 ⋅⋅2. [Beta Page](#beta-page)
 - [Introduction](#introduction)

@@ -4,6 +4,7 @@
 * [Instagram](https://instagram.com/chanedric)
 * [Google+](https://plus.google.com/108173317645034603378)
 * [YouTube](https://www.youtube.com/channel/UCr2qrcCxls5FnYXsNFtVEzw)
+* [Github](https://github.com/Chan4077)
 
 ## Related Websites:
 * [My Blog](https://chanziyangedric.blogspot.sg)
@@ -11,3 +12,7 @@
 * [Angular Material](https://material.angularjs.org/latest)
 * [Material Design Lite](https://getmdl.io)
 * [Angular](https://angularjs.org)
+
+## Related Projects:
+- [Markdown](https://github.com/Chan4077/Markdown)
+- [helloworld](https://github.com/Chan4077/helloworld)

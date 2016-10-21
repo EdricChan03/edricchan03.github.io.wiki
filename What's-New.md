@@ -2,18 +2,22 @@
 - [Dates](#dates)
 - [In Progress/Todo](#in-progresstodo)
 
+---
 ## Dates:
 - [13 Sept 2016](#13-sept-2016)
 - [14 Sept 2016](#14-sept-2016)
 - [16 Sept 2016](#16-sept-2016)
 - [24 Sept 2016](#24-sept-2016)
 - [30 Sept 2016](#30-sept-2016)
+- [22 Oct 2016](#22-oct-2016)
 
+---
 ### In Progress/Todo:
 - [ ] Migrate Beta site to Main
 - [ ] Add functional share button at Beta site
-- [ ] Make `Send Feedback` and `Get Help` functional
+- [ ] Add functional search at Help site
 
+---
 ### 13 Sept 2016
 - [x] Finally got the `md-sidenav` working
 - [x] My Beta Site is almost finished
@@ -38,3 +42,7 @@
 ### 30 Sept 2016
 - [x] Format file locations
 - [x] Add new favicon
+
+### 22 Oct 2016
+- [x] Make `Send Feedback` and `Get Help` functional
+- [x] Add new [Help site](https://chan4077.github.io/help)

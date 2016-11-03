@@ -17,6 +17,7 @@
 - [ ] Migrate Beta site to Main
 - [ ] Add functional share button at Beta site
 - [ ] Add functional search at Help site
+- [ ] Make settings functional
 
 ---
 ### 13 Sept 2016

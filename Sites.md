@@ -9,6 +9,7 @@
   * [AngularJS](https://chan4077.github.io/angular/angularjs.html)
   * [AngularToDo](https://chan4077.github.io/angular/angulartodo.html)
 * [Blog](https://chan4077.github.io/blog)
+* [Help](https://chan4077.github.io/help)
 * [Media](https://chan4077.github.io/media)
 * [Notes](https://chan4077.github.io/notes)
 * [Portfolio](https://chan4077.github.io/about)

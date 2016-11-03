@@ -19,3 +19,4 @@
 # Future:
 * [Beta Site](https://chan4077.github.io/angular/test.html)
 * Store
+* Project Sites **(WIP)**

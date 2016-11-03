@@ -10,6 +10,7 @@
 - [24 Sept 2016](#24-sept-2016)
 - [30 Sept 2016](#30-sept-2016)
 - [22 Oct 2016](#22-oct-2016)
+- [3 Nov 2016](#3-nov-2016)
 
 ---
 ### In Progress/Todo:
@@ -37,7 +38,7 @@
 
 ### 24 Sept 2016
 - [x] Add table of contents to the wiki
-- [x] Change from [Material Icons](https://design.google.com/icons) to [materialdesignicons](https://materialdesignicons.com) - **This only applies to Test site**
+- [x] Change from [Material Icons](https://design.google.com/icons) to [materialdesignicons](https://materialdesignicons.com) - **This only applies to Test site & Help site**
 
 ### 30 Sept 2016
 - [x] Format file locations
@@ -46,3 +47,7 @@
 ### 22 Oct 2016
 - [x] Make `Send Feedback` and `Get Help` functional
 - [x] Add new [Help site](https://chan4077.github.io/help)
+
+### 3 Nov 2016
+- [x] Migrated About site to Angular Material
+- [x] Add more settings in settings dialog (Fixes #17)

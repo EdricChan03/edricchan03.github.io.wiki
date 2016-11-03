@@ -47,7 +47,7 @@ A. Here it is:
 <!--Script for app bootstrap-->
 <script>
 // Substitute BlankApp as your app name
-angular.module('BlankApp', ['ngMaterial']);
+angular.module('BlankApp', ['ngAnimate', 'ngAria', 'ngMaterial', 'ngMessages']);
 // Note: You can put this in a javascript file (*.js), just remember to import it!
 </script>
 </html>

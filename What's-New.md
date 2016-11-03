@@ -50,4 +50,4 @@
 
 ### 3 Nov 2016
 - [x] Migrated About site to Angular Material
-- [x] Add more settings in settings dialog (Fixes #17)
+- [x] Add more settings in settings dialog (Fixes [#17](https://github.com/Chan4077/chan4077.github.io/issues/17))

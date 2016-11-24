@@ -11,13 +11,13 @@
 - [30 Sept 2016](#30-sept-2016)
 - [22 Oct 2016](#22-oct-2016)
 - [3 Nov 2016](#3-nov-2016)
+- [24 Nov 2016](#24-nov-2016)
 
 ---
 ### In Progress/Todo:
 - [ ] Migrate Beta site to Main
 - [ ] Add functional share button at Beta site
 - [ ] Add functional search at Help site
-- [ ] Make settings functional
 
 ---
 ### 13 Sept 2016
@@ -52,3 +52,7 @@
 ### 3 Nov 2016
 - [x] Migrated About site to Angular Material
 - [x] Add more settings in settings dialog (Fixes [#17](https://github.com/Chan4077/chan4077.github.io/issues/17))
+
+### 24 Nov 2016
+- [x] Made settings functional
+- [x] Add `tags` and `categories` in `_config.yml`

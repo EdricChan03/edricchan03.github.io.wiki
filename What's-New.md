@@ -1,6 +1,7 @@
 # Contents:
 - [Dates](#dates)
-- [In Progress/Todo](#in-progresstodo)
+- [Todo](#todo)
+- [In Progress](#in-progress)
 
 ---
 ## Dates:
@@ -15,10 +16,12 @@
 - [26 Nov 2016](#26-nov-2016)
 
 ---
-### In Progress/Todo:
-- [ ] Migrate Beta site to Main
+### Todo:
 - [ ] Add functional share button at Beta site
-- [ ] Add functional search at Help site
+- [ ] Add functional search for help artilces at Help site
+
+### In Progress:
+- [ ] Migrate Beta site to Main
 
 ---
 ### 13 Sept 2016

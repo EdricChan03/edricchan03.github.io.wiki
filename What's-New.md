@@ -12,6 +12,7 @@
 - [22 Oct 2016](#22-oct-2016)
 - [3 Nov 2016](#3-nov-2016)
 - [24 Nov 2016](#24-nov-2016)
+- [26 Nov 2016](#26-nov-2016)
 
 ---
 ### In Progress/Todo:
@@ -56,3 +57,8 @@
 ### 24 Nov 2016
 - [x] Made settings functional
 - [x] Add `tags` and `categories` in `_config.yml`
+
+### 26 Nov 2016
+- [x] Add troubleshooting methods for Google Chrome on Mac not loading properly
+- [x] Update screenshot of Beta site
+- [x] Add `View on Github` on Beta site

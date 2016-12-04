@@ -14,11 +14,12 @@
 - [3 Nov 2016](#3-nov-2016)
 - [24 Nov 2016](#24-nov-2016)
 - [26 Nov 2016](#26-nov-2016)
+- [4 Dec 2016](#4-dec-2016)
 
 ---
 ### Todo:
 - [ ] Add functional share button at Beta site
-- [ ] Add functional search for help artilces at Help site
+- [ ] Add functional search for help articles at Help site
 
 ### In Progress:
 - [ ] Migrate Beta site to Main
@@ -65,3 +66,7 @@
 - [x] Add troubleshooting methods for Google Chrome on Mac not loading properly
 - [x] Update screenshot of Beta site
 - [x] Add `View on Github` on Beta site
+
+### 4 Dec 2016
+- [x] Make `More Info` button redirect to this site
+- [x] Update `mdi.svg`

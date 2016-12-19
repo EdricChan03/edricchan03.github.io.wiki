@@ -15,6 +15,8 @@
 - [24 Nov 2016](#24-nov-2016)
 - [26 Nov 2016](#26-nov-2016)
 - [4 Dec 2016](#4-dec-2016)
+- [17 Dec 2016](#17-dec-2016)
+- [19 Dec 2016](#19-dec-2016)
 
 ---
 ### Todo:
@@ -70,3 +72,10 @@
 ### 4 Dec 2016
 - [x] Make `More Info` button redirect to this site
 - [x] Update `mdi.svg`
+
+### 17 Dec 2016
+- [x] Update `default.html` to `ngMaterial` -> This _should_ work now!
+- [x] Remove Preferences page
+
+### 19 Dec 2016
+- [x] Remove mdVideo site

@@ -13,7 +13,7 @@ To where this goes: [Chan4077.Github.io](https://chan4077.github.io)
 # Snapshot of the Site:
 
 ## Main Page:
-![Main Page](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/master/wiki/img/wiki_mainpage.jpg)
+![Main Page](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/master/wiki/img/wiki_main.jpg)
 
 ## Beta Page:
 ![Beta Page](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/master/wiki/img/wiki_beta_new.jpg)

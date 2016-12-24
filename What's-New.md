@@ -4,7 +4,7 @@
 - [Dates](#dates)
 - [Todo](#todo)
 - [In Progress](#in-progress)
-- [Recent](#24-dec-2016)
+- **[Recent](#24-dec-2016)**
 
 ---
 ## Dates:
@@ -86,3 +86,4 @@
 
 ### 24 Dec 2016
 - [x] Add `md-whiteframe="1"` to `site-toolbar`
+- [x] Add Recent link

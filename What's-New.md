@@ -20,9 +20,8 @@
 - [17 Dec 2016](#17-dec-2016)
 - [19 Dec 2016](#19-dec-2016)
 - [24 Dec 2016](#24-dec-2016)
----
-***
 
+---
 ### Todo:
 - [ ] Add functional share button at Beta site
 - [ ] Add functional search for help articles at Help site

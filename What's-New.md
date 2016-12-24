@@ -1,3 +1,5 @@
+
+***
 # Contents:
 - [Dates](#dates)
 - [Todo](#todo)
@@ -19,6 +21,8 @@
 - [19 Dec 2016](#19-dec-2016)
 
 ---
+***
+
 ### Todo:
 - [ ] Add functional share button at Beta site
 - [ ] Add functional search for help articles at Help site
@@ -79,3 +83,6 @@
 
 ### 19 Dec 2016
 - [x] Remove mdVideo site
+
+### 24 Dec 2016
+- [x] Add `md-whiteframe="1"` to `site-toolbar`

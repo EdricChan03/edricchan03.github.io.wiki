@@ -14,7 +14,6 @@
 * [Media](https://chan4077.github.io/media)
 * [Notes](https://chan4077.github.io/notes)
 * [Portfolio](https://chan4077.github.io/about)
-* [Preferences](https://chan4077.github.io/preferences)
 * [Projects](https://chan4077.github.io/projects)
 * [**Search**](https://cse.google.com/cse/publicurl?cx=008864691107536707983:7oybwhkxxsw)
 

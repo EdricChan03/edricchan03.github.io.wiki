@@ -1,7 +1,7 @@
 ## Copyrights:
-© Studio 10 2016. All rights reserved.
+© Studio 10 2017. All rights reserved.
 
-© Angular and Angular Material - Google 2016. All rights reserved.
+© Angular and Angular Material - Google 2017. All rights reserved.
 
 ---
 ## Licenses:

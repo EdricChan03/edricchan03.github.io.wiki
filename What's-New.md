@@ -4,7 +4,7 @@
 - [Dates](#dates)
 - [Todo](#todo)
 - [In Progress](#in-progress)
-- **[Recent](#28-dec-2016)**
+- **[Recent](#4-jan-2017)**
 
 ---
 ## Dates:
@@ -22,6 +22,7 @@
 - [19 Dec 2016](#19-dec-2016)
 - [24 Dec 2016](#24-dec-2016)
 - [28 Dec 2016](#28-dec-2016)
+- [4 Jan 2017](#4-jan-2017)
 
 ---
 ### Todo:
@@ -91,3 +92,6 @@
 
 ### 28 Dec 2016
 - [x] Updated `README.md`
+
+### 4 Jan 2017
+- [x] Update copyrights to 2017 _(you can see the change on the footer at the bottom of the page)_

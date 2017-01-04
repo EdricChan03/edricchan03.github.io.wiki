@@ -95,3 +95,4 @@
 
 ### 4 Jan 2017
 - [x] Update copyrights to 2017 _(you can see the change on the footer at the bottom of the page)_
+- [x] The [`Main Site 1.0.0`](https://github.com/Chan4077/chan4077.github.io/milestone/2) **milestone** is officially closed!

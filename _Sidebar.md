@@ -1,4 +1,5 @@
 # Recommended Pages:
+* [Milestones](https://github.com/Chan4077/chan4077.github.io/wiki/Milestones)
 * [What's New](https://github.com/Chan4077/chan4077.github.io/wiki/What's-New)
 * [Report an Issue](https://github.com/Chan4077/chan4077.github.io/wiki/Report-an-Issue)
 * [Site Directory](https://github.com/Chan4077/chan4077.github.io/wiki/Sites)

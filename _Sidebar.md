@@ -1,10 +1,10 @@
-## Recommended Pages:
+# Recommended Pages:
 * [What's New](https://github.com/Chan4077/chan4077.github.io/wiki/What's-New)
 * [Report an Issue](https://github.com/Chan4077/chan4077.github.io/wiki/Report-an-Issue)
 * [Site Directory](https://github.com/Chan4077/chan4077.github.io/wiki/Sites)
 
 ---
-## Follow me on:
+# Follow me on:
 * [Twitter](https://twitter.com/Chan4077)
 * [Facebook](https://facebook.com/Chan4077)
 * [Instagram](https://instagram.com/chanedric)
@@ -16,7 +16,7 @@
 * [StackOverflow](http://stackoverflow.com/users/6782707/edric)
 
 ---
-## Related Websites:
+# Related Websites:
 * [My Blog](https://chanziyangedric.blogspot.sg)
 * [Google Drive -> Projects](https://drive.google.com/drive/folders/0Bxl_bIp5zf4CSEVLYkVwUnJhUFU)
 * [Angular Material](https://material.angularjs.org/latest)
@@ -24,6 +24,6 @@
 * [Angular](https://angularjs.org)
 
 ---
-## Related Projects:
+# Related Projects:
 - [Markdown](https://github.com/Chan4077/Markdown)
 - [helloworld](https://github.com/Chan4077/helloworld)

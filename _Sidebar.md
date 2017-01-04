@@ -22,8 +22,8 @@
 * [My Blog](https://chanziyangedric.blogspot.sg)
 * [Google Drive -> Projects](https://drive.google.com/drive/folders/0Bxl_bIp5zf4CSEVLYkVwUnJhUFU)
 * [Angular Material](https://material.angularjs.org/latest)
-* [Material Design Lite](https://getmdl.io)
 * [Angular](https://angularjs.org)
+* [Website](https://chan4077.github.io)
 
 ---
 # Related Projects:

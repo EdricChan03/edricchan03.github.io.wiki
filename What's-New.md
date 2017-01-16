@@ -4,7 +4,7 @@
 - [Dates](#dates)
 - [Todo](#todo)
 - [In Progress](#in-progress)
-- **[Recent](#4-jan-2017)**
+- **[Recent](#16-jan-2017)**
 
 ---
 ## Dates:
@@ -23,6 +23,7 @@
 - [24 Dec 2016](#24-dec-2016)
 - [28 Dec 2016](#28-dec-2016)
 - [4 Jan 2017](#4-jan-2017)
+- [16 Jan 2017](#16-jan-2017)
 
 ---
 ### Todo:
@@ -98,3 +99,6 @@
 - [x] The [`Main Site 1.0.0`](https://github.com/Chan4077/chan4077.github.io/milestone/2) **milestone** is officially closed!
 - [x] There is a new `Milestones` page! View it [**here**](https://github.com/Chan4077/chan4077.github.io/wiki/Milestones)
 - [x] **WARNING: Breaking Change** [Commit](https://github.com/Chan4077/chan4077.github.io/commit/a1c444eb763fa5ee1a66fd9ac9840bb4194ac4c2)
+
+### 16 Jan 2017
+- [x] Update [Google+ link](https://plus.google.com/+EdricChan03)

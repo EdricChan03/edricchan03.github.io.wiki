@@ -2,7 +2,8 @@
 - [Site Directory](#site-directory)
 - [Future](#future)
 
-# Site Directory:
+---
+## Site Directory:
 
 * [Main](https://chan4077.github.io)
 * [Angular](https://chan4077.github.io/angular)
@@ -19,7 +20,6 @@
 * [Projects](https://chan4077.github.io/projects)
 * [**Search**](https://cse.google.com/cse/publicurl?cx=008864691107536707983:7oybwhkxxsw)
 
-# Future:
-* [Beta Site](https://chan4077.github.io/angular/test.html)
+## Future:
 * Store
 * Project Sites **(WIP)**

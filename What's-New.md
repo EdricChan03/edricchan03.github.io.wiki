@@ -4,7 +4,7 @@
 - [Dates](#dates)
 - [Todo](#todo)
 - [In Progress](#in-progress)
-- **[Recent](#16-jan-2017)**
+- **[Recent](#1-feb-2017)**
 
 ---
 ## Dates:
@@ -24,6 +24,8 @@
 - [28 Dec 2016](#28-dec-2016)
 - [4 Jan 2017](#4-jan-2017)
 - [16 Jan 2017](#16-jan-2017)
+- [29 Jan 2017](#29-jan-2017)
+- [1 Feb 2017](#1-feb-2017)
 
 ---
 ### Todo:
@@ -102,3 +104,10 @@
 
 ### 16 Jan 2017
 - [x] Update [Google+ link](https://plus.google.com/+EdricChan03)
+
+### 29 Jan 2017
+- [x] Update [Material Design Icons](https://materialdesignicons.com) to version `1.8.36`
+
+### 1 Feb 2017
+- [x] Add [topics](https://help.github.com/articles/about-topics/) to repo
+  - Blog post for topics: https://github.com/blog/2309-introducing-topics

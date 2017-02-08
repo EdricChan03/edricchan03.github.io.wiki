@@ -4,7 +4,7 @@
 - [Dates](#dates)
 - [Todo](#todo)
 - [In Progress](#in-progress)
-- **[Recent](#1-feb-2017)**
+- **[Recent](#8-feb-2017)**
 
 ---
 ## Dates:
@@ -26,6 +26,7 @@
 - [16 Jan 2017](#16-jan-2017)
 - [29 Jan 2017](#29-jan-2017)
 - [1 Feb 2017](#1-feb-2017)
+- [8 Feb 2017](#8-feb-2017)
 
 ---
 ### Todo:
@@ -111,3 +112,7 @@
 ### 1 Feb 2017
 - [x] Add [topics](https://help.github.com/articles/about-topics/) to repo
   - Blog post for topics: https://github.com/blog/2309-introducing-topics
+
+### 8 Feb 2017
+- [x] Add [Disqus](https://disqus.com) for commenting on blog posts. _(BREAKING change)_
+- *WARNING - Breaking change*: Update angular sub-website to use `AngularJS` instead of `jekyll`.

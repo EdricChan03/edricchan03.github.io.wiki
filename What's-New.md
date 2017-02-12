@@ -4,7 +4,7 @@
 - [Dates](#dates)
 - [Todo](#todo)
 - [In Progress](#in-progress)
-- **[Recent](#8-feb-2017)**
+- **[Recent](#12-feb-2017)**
 
 ---
 ## Dates:
@@ -27,14 +27,17 @@
 - [29 Jan 2017](#29-jan-2017)
 - [1 Feb 2017](#1-feb-2017)
 - [8 Feb 2017](#8-feb-2017)
+- [11 Feb 2017](#11-feb-2017)
+- [12 Feb 2017](#12-feb-2017)
 
 ---
 ### Todo:
 - [ ] Add functional share button at Beta site
 - [ ] Add functional search for help articles at Help site
+- [ ] Make settings save to `localStorage`
 
 ### In Progress:
-- [ ] Migrate Beta site to Main
+- [x] Migrate Beta site to Main
 
 ---
 ### 13 Sept 2016
@@ -116,3 +119,9 @@
 ### 8 Feb 2017
 - [x] Add [Disqus](https://disqus.com) for commenting on blog posts. _(BREAKING change)_
 - *WARNING - Breaking change*: Update angular sub-website to use `AngularJS` instead of `jekyll`.
+
+### 11 Feb 2017
+- [x] Change toolbar to directive - `<blog-toolbar></blog-toolbar>`, although this was broken. (See [#30](https://github.com/Chan4077/chan4077.github.io/issues/30))
+
+### 12 Feb 2017
+- [x] Fix [#30](https://github.com/Chan4077/chan4077.github.io/issues/30)

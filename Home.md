@@ -7,22 +7,4 @@
 - [Projects (Wiki)](#projects-wiki)
 
 # Welcome to the chan4077.github.io wiki!
-
-To where this goes: [Chan4077.Github.io](https://chan4077.github.io)
-
-# Snapshot of the Site:
-
-## Main Page:
-![Main Page](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/master/wiki/img/wiki_main.jpg)
-
-## Beta Page:
-![Beta Page](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/master/wiki/img/wiki_beta_new.jpg)
-
-# Introduction:
-In this wiki, I will show you through my project site!
-You can find the navigation links when you click on the arrow:
-
-![Wiki Navigation](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/master/wiki/img/wiki_nav.jpg)
-
-# Projects (Wiki):
-![Wiki Projects](https://raw.githubusercontent.com/Chan4077/chan4077.github.io/master/wiki/img/wiki_project.jpg)
+**README:** Please note that I will be permanently removing this and instead will be [here](https://githubpageschan4077.firebaseapp.com)
